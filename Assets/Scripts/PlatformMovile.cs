@@ -100,7 +100,7 @@ public class PlatformMovile : MonoBehaviour
     {
         if (pointsSpawn != null && pointsSpawn.Length > 1)
         {
-            Gizmos.color = Color.green;
+            Gizmos.color = Color.yellow;
 
             for (int i = 0; i < pointsSpawn.Length - 1; i++)
             {

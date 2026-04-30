@@ -53,6 +53,12 @@ public class PlayerController : MonoBehaviour
         UpdateRawMove();
     }
 
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawWireSphere(transform.position, 0.3f);
+    }
+
     private void OnDrawGizmosSelected()
     {
         if (hitBoxSword == null)
